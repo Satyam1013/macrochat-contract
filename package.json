@@ -1,0 +1,14 @@
+{
+  "name": "@macropage/macrochat-contract",
+  "version": "0.1.0",
+  "description": "Shared API contract for macroChat. Backend, dashboard and widget all depend on this.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc"
+  },
+  "repository": { "type": "git", "url": "git+https://github.com/macropage/macrochat-contract.git" },
+  "devDependencies": { "typescript": "^5.6.0" }
+}
